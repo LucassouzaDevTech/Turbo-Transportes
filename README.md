@@ -1,6 +1,6 @@
 # 🚚 Turbo Transportes
 
-![Freelance](https://img.shields.io/badge/Projeto-Freelancer-blueviolet?style=flat-square) ![Status](https://img.shields.io/badge/Status-Em%20Produção-success?style=flat-square)
+![Freelance](https://img.shields.io/badge/Projeto-Freelancer-blueviolet?style=flat-square) ![Entregue](https://img.shields.io/badge/Entregue-✓-brightgreen?style=flat-square)
 
 > Sistema de gestão para transportadoras — controle de fretes, fiados, veículos, gastos e rotas em um só lugar.
 > 
